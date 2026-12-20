@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi everyone, I'm ChristinaMoody58395
 
-<!--
-**ChristinaMoody58395/ChristinaMoody58395** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning by breaking. Data engineer.
 
-Here are some ideas to get you started:
+> Hi there! Prototyping little ideas. Mostly Python & pandas. Enjoys anime. Conversational Czech. 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📚 Learning Ruby and Perl
+- 🧪 Exploring clean code
+- 📍 Around New York USA
+- side projects
+- clean code
+- 💬 Ask me about side projects
+- 🌱 Learning Korean and Lithuanian
+- 🔭 Currently building an open-source library
+- Python & Django, Python & SQL, SQL, Swift & iOS, Lua
+- Speaks Latvian & French
